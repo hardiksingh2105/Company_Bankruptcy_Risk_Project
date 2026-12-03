@@ -74,7 +74,7 @@ streamlit run app.py
 
 The app opens in your browser. Use **Analyze a company** to test an anonymous held-out example or upload a CSV with the 64 feature columns. Use **Model performance** to show the real held-out test results.
 
-## 5. What to demonstrate to your professor
+## 5. What to demonstrate-
 
 1. Show the UCI dataset source and explain what one row and the target mean.
 2. Show the class imbalance (bankrupt vs non-bankrupt counts).
@@ -88,6 +88,3 @@ The app opens in your browser. Use **Analyze a company** to test an anonymous he
 
 The output is a **model score**, not a calibrated real-world probability of bankruptcy. The threshold is selected on validation data and is used to classify a score as lower or elevated model risk. This is an educational model, not financial advice or a production credit-risk decision system.
 
-## Suggested report citation
-
-Tomczak, S. (2016). *Polish Companies Bankruptcy* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5F600. License: CC BY 4.0.
